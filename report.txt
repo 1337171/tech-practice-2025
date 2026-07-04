@@ -1,0 +1,108 @@
+(1500, 15)
+<class 'pandas.DataFrame'>
+RangeIndex: 1500 entries, 1500 to 2999
+Data columns (total 15 columns):
+ #   Column                                         Non-Null Count  Dtype  
+---  ------                                         --------------  -----  
+ 0   Country                                        1500 non-null   str    
+ 1   Region                                         1500 non-null   str    
+ 2   Year                                           1500 non-null   int64  
+ 3   Water Source Type                              1500 non-null   str    
+ 4   Water Treatment Method                         1127 non-null   str    
+ 5   Cholera Cases per 100,000 people               1500 non-null   int64  
+ 6   Typhoid Cases per 100,000 people               1500 non-null   int64  
+ 7   Infant Mortality Rate (per 1,000 live births)  1500 non-null   float64
+ 8   GDP per Capita (USD)                           1500 non-null   int64  
+ 9   Healthcare Access Index (0-100)                1500 non-null   float64
+ 10  Urbanization Rate (%)                          1500 non-null   float64
+ 11  Sanitation Coverage (% of Population)          1500 non-null   float64
+ 12  Rainfall (mm per year)                         1500 non-null   int64  
+ 13  Temperature (°C)                               1500 non-null   float64
+ 14  Population Density (people per km²)            1500 non-null   int64  
+dtypes: float64(5), int64(6), str(4)
+memory usage: 175.9 KB
+Country                                            0
+Region                                             0
+Year                                               0
+Water Source Type                                  0
+Water Treatment Method                           373
+Cholera Cases per 100,000 people                   0
+Typhoid Cases per 100,000 people                   0
+Infant Mortality Rate (per 1,000 live births)      0
+GDP per Capita (USD)                               0
+Healthcare Access Index (0-100)                    0
+Urbanization Rate (%)                              0
+Sanitation Coverage (% of Population)              0
+Rainfall (mm per year)                             0
+Temperature (°C)                                   0
+Population Density (people per km²)                0
+Колонка>	среднее	медиана	отклонение
+Cholera Cases per 100,000 people>	24.12;	24.00;	14.34
+Typhoid Cases per 100,000 people>	49.36;	49.00;	29.23
+Infant Mortality Rate (per 1,000 live births)>	50.17;	49.44;	28.31
+GDP per Capita (USD)>	50055.23;	49681.00;	28723.64
+Healthcare Access Index (0-100)>	49.86;	49.88;	28.78
+Urbanization Rate (%)>	49.81;	48.91;	22.62
+Sanitation Coverage (% of Population)>	60.57;	60.37;	23.18
+Rainfall (mm per year)>	1571.89;	1544.00;	827.99
+Temperature (°C)>	20.37;	20.62;	11.69
+Population Density (people per km²)>	499.81;	503.00;	280.00
+Country
+Brazil        162
+Nigeria       155
+Pakistan      154
+Bangladesh    153
+India         153
+China         150
+Indonesia     149
+USA           147
+Mexico        141
+Ethiopia      136
+Name: count, dtype: int64
+Region
+East       306
+Central    303
+West       302
+South      297
+North      292
+Name: count, dtype: int64
+Year
+2006    73
+2017    71
+2010    69
+2011    68
+2024    67
+2004    66
+2001    65
+2016    64
+2009    64
+2013    61
+2002    61
+2022    61
+2005    61
+2023    61
+2021    60
+2015    58
+2007    58
+2019    57
+2000    57
+2018    54
+2012    54
+2008    51
+2014    48
+2020    46
+2003    45
+Name: count, dtype: int64
+Water Source Type
+Spring    278
+Tap       268
+Lake      255
+Well      246
+River     234
+Pond      219
+Name: count, dtype: int64
+Water Treatment Method
+Boiling         401
+Chlorination    366
+Filtration      360
+Name: count, dtype: int64
