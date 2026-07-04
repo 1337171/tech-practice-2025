@@ -52,6 +52,8 @@ class ScatterApp:
         self.x_buttons = {}
         # ссылка на картинку графика (защита от сборщика мусора)
         self.photo_image = None
+        # текущий график в виде картинки PIL.Image
+        self.plot_image = None
         # текущая фигура matplotlib (используется при сохранении)
         self.fig = None
 
@@ -156,12 +158,18 @@ class ScatterApp:
         self.fig = self.make_figure()
         buf = io.BytesIO()
         self.fig.savefig(buf)
-        img = Image.open(buf)
-        self.photo_image = ImageTk.PhotoImage(img)
+        # график хранится картинкой (PIL.Image): в задании 4 поверх
+        # него выполняется ручное рисование
+        self.plot_image = Image.open(buf).convert('RGB')
+        self.show_image()
+        self.highlight_buttons()
+
+    def show_image(self):
+        """Выводит текущую картинку графика на Canvas."""
+        self.photo_image = ImageTk.PhotoImage(self.plot_image)
         self.canvas.delete('all')
         self.canvas.create_image(0, 0, anchor=tkinter.NW,
                                  image=self.photo_image)
-        self.highlight_buttons()
 
 
 if __name__ == '__main__':
